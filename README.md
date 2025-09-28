@@ -38,6 +38,12 @@ createRoot(document.getElementById('root')).render(
 
 ## 4 集成 axios
 
-```
+```bash
 npm install axios
+```
+
+## 5. 开发环境通过 mock 模拟数据
+
+```bash
+npm install mockjs vite-plugin-mock cross-env --save-dev
 ```

@@ -36,6 +36,14 @@ const router = createBrowserRouter([
       },
 ],
   },
+   {
+    path: "login",
+    element: (
+      <LazyWrapper>
+        <Login />
+      </LazyWrapper>
+    ),
+  },
   {
     path: "*",
     element: (
