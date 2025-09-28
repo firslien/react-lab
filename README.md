@@ -23,7 +23,10 @@ npm install antd
 npm install react-router-dom
 ```
 
+main.jsx
 ```javascript
+import { BrowserRouter } from 'react-router-dom'
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
@@ -31,4 +34,10 @@ createRoot(document.getElementById('root')).render(
     </BrowserRouter>
   </StrictMode>,
 )
+```
+
+## 4 集成 axios
+
+```
+npm install axios
 ```
