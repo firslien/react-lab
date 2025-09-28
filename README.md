@@ -2,7 +2,7 @@
 
 项目用于测试 react 组件
 
-## 1. 初始化
+## 1. 项目初始化
 
 ```bash
 npm create vite@latest react-lab -- --template react
