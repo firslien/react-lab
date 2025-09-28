@@ -16,3 +16,19 @@ npm run dev
 ```bash
 npm install antd
 ```
+
+## 3. 集成 react-router-dom
+
+```bash
+npm install react-router-dom
+```
+
+```javascript
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
+  </StrictMode>,
+)
+```
