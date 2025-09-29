@@ -1,22 +1,25 @@
 import React from "react";
 import { Layout, Menu } from "antd";
 import { Link, Outlet, useLocation } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import LanguageSwitcher from "../components/LanguageSwitcher";
 
 const { Sider, Content, Header } = Layout;
 
-const items = [
-  {
-    key: "/products",
-    label: <Link to="/products">产品</Link>,
-  },
-  {
-    key: "/orders",
-    label: <Link to="/orders">订单</Link>,
-  }
-];
-
 export default function SidebarLayout() {
   const location = useLocation();
+  const { t } = useTranslation('navigation');
+
+  const items = [
+    {
+      key: "/products",
+      label: <Link to="/products">{t('menu.products')}</Link>,
+    },
+    {
+      key: "/orders",
+      label: <Link to="/orders">{t('menu.orders')}</Link>,
+    }
+  ];
 
   return (
     <Layout style={{ minHeight: "100vh" }}>
@@ -33,7 +36,7 @@ export default function SidebarLayout() {
             fontWeight: "bold"
           }}
         >
-          React-Lab
+{t('appName')}
         </div>
         <Menu
           theme="dark"
@@ -44,7 +47,9 @@ export default function SidebarLayout() {
         />
       </Sider>
       <Layout>
-        <Header style={{ background: "#fff" }} />
+        <Header style={{ background: "#fff", padding: "0 24px", display: "flex", justifyContent: "flex-end", alignItems: "center" }}>
+          <LanguageSwitcher />
+        </Header>
         <Content style={{ margin: 16 }}>
           <div style={{ padding: 16, background: "#fff", minHeight: 360 }}>
             <Outlet />

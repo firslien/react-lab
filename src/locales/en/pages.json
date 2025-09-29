@@ -1,0 +1,15 @@
+{
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome to React-Lab"
+  },
+  "products": {
+    "title": "Product Management",
+    "description": "Manage your product information here"
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Sorry, the page you visited does not exist.",
+    "backHome": "Back Home"
+  }
+}

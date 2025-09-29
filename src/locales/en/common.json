@@ -1,0 +1,20 @@
+{
+  "loading": "Loading...",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "add": "Add",
+  "search": "Search",
+  "reset": "Reset",
+  "submit": "Submit",
+  "back": "Back",
+  "next": "Next",
+  "prev": "Previous",
+  "finish": "Finish",
+  "close": "Close",
+  "ok": "OK",
+  "yes": "Yes",
+  "no": "No"
+}

@@ -1,0 +1,8 @@
+{
+  "appName": "React-Lab",
+  "menu": {
+    "home": "Home",
+    "products": "Products",
+    "orders": "Orders"
+  }
+}

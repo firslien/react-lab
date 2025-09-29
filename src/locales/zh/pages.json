@@ -1,0 +1,15 @@
+{
+  "home": {
+    "title": "首页",
+    "welcome": "欢迎使用React-Lab"
+  },
+  "products": {
+    "title": "产品管理",
+    "description": "在这里管理您的产品信息"
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "抱歉，您访问的页面不存在。",
+    "backHome": "返回首页"
+  }
+}
